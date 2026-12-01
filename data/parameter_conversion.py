@@ -7,8 +7,14 @@ seconds_per_day = 24 * 3600
 mm_per_m = 1000
 area_catchment_m2 = 115_000_000  # m^2 (approximate area of the catchment)
 
-# %% Change units
+# %% Rename parameters
 df_param_new = df_param_old.copy()
+df_param_new["Parameter"] = df_param_new["Parameter"].replace({
+    "lambda": "lambda_",
+    "S2_max": "S_2_max",
+})
+
+# %% Change units
 units_old = ["m^3", "m^3/s", "s^-1"]
 units_new = ["mm", "mm/d", "d^-1"]
 numerical_columns = ["Minimum", "Maximum", "Value"]
@@ -34,8 +40,8 @@ df_param_new.loc[df_param_new["Parameter"] == "alpha", numerical_columns] = [
     default_alpha,
 ]
 
-# %% Manual changes following experiments by Lucas Boeyeksn
-df_param_new.loc[df_param_new["Parameter"] == "lambda", "Minimum"] = 0.1
+# %% Manual changes following experiments by Lucas Boeykens
+df_param_new.loc[df_param_new["Parameter"] == "lambda_", "Minimum"] = 0.1
 df_param_new.loc[df_param_new["Parameter"] == "Smax", "Maximum"] = 730.0
 df_param_new.loc[df_param_new["Parameter"] == "kappa_2", "Minimum"] = 25.0
 df_param_new.loc[df_param_new["Parameter"] == "kappa_2", "Maximum"] = 250.0

@@ -18,23 +18,9 @@ The model is forced with precipitation $P(t)$ and potential evaporation $E_p(t)$
 #| label: tbl-parameters
 #| tbl-cap: Model parameters together with their units, minimum and maximum value and a set of uncalibrated values
 import pandas as pd
+from hydromod.constants import parameter_labels, unit_labels
 
 df_parameters = pd.read_csv("data/parameters_new.csv")
-parameter_labels = {
-    "lambda": r"$\lambda$",
-    "S_max": r"$S_{\mathrm{max}}$",
-    "b": r"$b$",
-    "alpha": r"$\alpha$",
-    "Q_p_max": r"$Q_{p,\mathrm{max}}$",
-    "beta": r"$\beta$",
-    "gamma": r"$\gamma$",
-    "S2_max": r"$S_{2,\mathrm{max}}$",
-    "kappa_2": r"$\kappa_2$",
-    "kappa_1": r"$\kappa_1$",
-}
-unit_labels = {
-    "d^-1": r"1/d",
-}
 df_parameters = df_parameters.replace({
     "Parameter": parameter_labels,
     "Units": unit_labels,

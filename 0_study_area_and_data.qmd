@@ -73,7 +73,7 @@ df_meta = pd.read_csv(
     FORCINGS_DISCHARGE_PROCESSED_DIR / FILENAME_FORCINGS_DISCHARGE_META,
     index_col=0,
 )
-df_meta.reset_index(inplace=True, names="Variable")
+df_meta = df_meta.reset_index(names="Variable")
 df_table = df_meta[["Variable", "unit", "name", "id", "thiessen_weight"]].rename(
     columns={
         "name": "Station",

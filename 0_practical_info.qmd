@@ -68,7 +68,7 @@ print(STEP_FACTOR)
 
 The evaluation of your work will be both orally and in writing. Both forms of evaluation expect individual submissions/participation, but you are of course strongly encouraged to discuss the exercises with your colleagues during the practicals.
 
-For the **written examination**, hand in the following by **Sunday 13/12 23:59** on Ufora:
+For the **written examination**, hand in the following by **Sunday 13/12 23:59** on Ufora ([*Opdrachten*](https://ufora.ugent.be/d2l/lms/dropbox/admin/mark/folder_submissions_users.d2l?db=150734&ou=1389667) section):
 
 - A PDF version of your report, which is rendered via Quarto. 
 - The full set of files (i.e. repository) including your solution as a `.zip` file. 
@@ -90,6 +90,6 @@ As the official instruction language of the course is Dutch, you are allowed to 
 When cross-referencing [figures](https://olivierbonte.github.io/imecos_software_guide/quarto.html#referencing-a-figure) or [tables](https://olivierbonte.github.io/imecos_software_guide/quarto.html#referencing-a-figure) in your report, you'll notice that by default English terms are used. E.g. `@fig-screenshot-download-button` will be rendered as @fig-screenshot-download-button. This is because the language of this document for Quarto is set to English (see `lang: en ` in `_quarto.yml`). The easiest way to deal with this is to use custom prefixes (see [here](https://quarto.org/docs/authoring/cross-references.html#references) for details). For example, using `[Figuur @fig-screenshot-download-button]` will be rendered as [Figuur @fig-screenshot-download-button].
 :::
 
-The **oral examination** will be held during the exam of this course (date TBD). It will consist of a discussion on your report and code. The focus will be on methodological choices you made, how you interpreted your results and the scientific discussion. 
+The **oral examination** will be held during the exam of this course (12/01/2027). It will consist of a discussion on your report and code. The focus will be on methodological choices you made, how you interpreted your results and the scientific discussion. 
 
 Lastly, note that following the [guidelines on the use of Generative AI tools](https://olivierbonte.github.io/imecos_software_guide/genai.html), you are allowed to use GenAI tools to help you with this report. Remember though that you are still responsible for the content of your report and code, and will be orally evaluated on your capacity to explain your work. Please mention at the end of your report (in the `6_conclusion.qmd` file in a new section) which GenAI tools you used (if any) and for what purpose.
